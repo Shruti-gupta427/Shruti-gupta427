@@ -39,40 +39,49 @@ Added mutation-tested assertions to the Rabi oscillation example, so its three p
 
 ## 🔥 Flagship Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<h3 align="center">🧠 CodePulse</h3>
-<p align="center"><b>AI code review platform</b></p>
+### 🧠 CodePulse
 
-![Live in Production](https://img.shields.io/badge/Live%20in%20Production-76B900?style=for-the-badge)
-
-- ⚡ Event-driven review pipeline on BullMQ
-- 🔍 Line-level issues, severity tags and fix suggestions
-- 🛡️ Circuit breaker for LLM outages
-- 🚦 Redis sliding-window rate limiter
-
-<code>TypeScript</code> <code>Express</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code> <code>Groq</code>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🔔 Signum</h3>
-<p align="center"><b>Real-time notification engine</b></p>
+**AI code review platform**
 
 ![Live in Production](https://img.shields.io/badge/Live%20in%20Production-76B900?style=for-the-badge)
 
-- 🎯 4-tier priority queue, so OTPs jump ahead of promos
-- 📡 Delivery over WebSocket, SSE and email
-- 🔁 Retries with exponential backoff (2s, 4s, 8s)
-- 📦 Dead-letter store for failed deliveries
+`Code → Queue → LLM review → Line-level fixes`
 
-<code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>WebSocket</code> <code>SSE</code> <code>Nodemailer</code>
+| Feature | How it works |
+|---|---|
+| ⚡ **Async pipeline** | BullMQ queues each submission |
+| 🔍 **AI review** | Issues, severity tags and fix suggestions |
+| 🛡️ **Resilience** | Circuit breaker for LLM outages |
+| 🚦 **Protection** | Redis sliding-window rate limiter |
 
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🔔 Signum
+
+**Real-time notification engine**
+
+![Live in Production](https://img.shields.io/badge/Live%20in%20Production-76B900?style=for-the-badge)
+
+`Event → Priority queue → WebSocket / SSE / Email`
+
+| Feature | How it works |
+|---|---|
+| 🎯 **Priority** | 4 tiers, so OTPs jump ahead of promos |
+| 📡 **Delivery** | WebSocket, SSE and email channels |
+| 🔁 **Retries** | Exponential backoff: 2s, 4s, 8s |
+| 📦 **Failures** | Kept in a dead-letter store |
+
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+
+</div>
 
 ## ☄️ Contribution Constellation
 
