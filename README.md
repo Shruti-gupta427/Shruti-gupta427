@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:6a11cb,100:2575fc&text=Shruti%20Gupta&fontColor=ffffff&fontSize=60" width="100%" alt="Shruti Gupta"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Backend+Engineer+in+the+making;Open+Source+Contributor+%40+NVIDIA+CUDA-Q+Pulse;I+build%2C+deploy+and+break+things+on+purpose" alt="Backend engineer and open source contributor"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;Open+Source+Contributor;Problem+Solver;Backend+Development;System+Design;Machine+Learning" alt="MERN stack developer, open source contributor, problem solver, backend development, system design, machine learning"/>
 
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)
 ![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
@@ -15,9 +15,17 @@
 
 ## 👩‍💻 About me
 
-- 🎓 B.Tech CSE at **IIITM Gwalior** (2024–2028)
-- ⚙️ I like backend systems: queues, real-time delivery, rate limiting and resilience
-- 🤝 Looking for **SDE internships**
+- 💻 MERN Stack Developer
+- 🌍 Open Source Contributor
+- 🧩 Problem Solver (900+ LeetCode problems)
+- ⚙️ Backend Development
+- 🏗️ System Design
+- 🤖 Machine Learning
+
+## 🎓 Academics
+
+**Indian Institute of Information Technology and Management, Gwalior**<br/>
+B.Tech in Computer Science and Engineering (2024–2028) · **CGPA: 8.52/10**
 
 ## ⚔️ Competitive Programming
 
@@ -31,11 +39,32 @@
 
 ## 🌟 Open Source
 
-![Live merged PR count](https://img.shields.io/github/issues-search?query=author%3AShruti-gupta427%20type%3Apr%20is%3Amerged%20-user%3AShruti-gupta427&label=Merged%20open%20source%20PRs&color=76B900&style=for-the-badge&logo=github)
-
-![NVIDIA](https://img.shields.io/badge/NVIDIA-CUDA--Q%20Pulse%20%7C%20PR%20Merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-
-Added mutation-tested assertions to the Rabi oscillation example, so its three printed claims are now actually checked.
+<table>
+  <tr>
+    <th></th>
+    <th align="left">Project</th>
+    <th align="left">Focus</th>
+    <th align="left">Contributions</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/NVIDIA.png" width="26" alt=""/></td>
+    <td><a href="https://github.com/NVIDIA/cudaq-pulse"><b>NVIDIA CUDA-Q Pulse</b></a></td>
+    <td>Quantum pulse compiler, Python, MLIR</td>
+    <td><a href="https://github.com/pulls?q=is%3Apr+author%3AShruti-gupta427+repo%3ANVIDIA%2Fcudaq-pulse">10 merged PRs</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/grafana.png" width="26" alt=""/></td>
+    <td><a href="https://github.com/grafana/dataviz"><b>Grafana Dataviz</b></a></td>
+    <td>Chart rendering fixes</td>
+    <td><a href="https://github.com/pulls?q=is%3Apr+author%3AShruti-gupta427+repo%3Agrafana%2Fdataviz">3 merged PRs</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/microsoft.png" width="26" alt=""/></td>
+    <td><a href="https://github.com/microsoft/FLAML"><b>Microsoft FLAML</b></a></td>
+    <td>AutoML, GPU training support</td>
+    <td><a href="https://github.com/pulls?q=is%3Apr+author%3AShruti-gupta427+repo%3Amicrosoft%2FFLAML">1 merged PR</a></td>
+  </tr>
+</table>
 
 ## 🔥 Flagship Projects
 
