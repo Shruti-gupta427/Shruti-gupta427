@@ -130,8 +130,29 @@ B.Tech in Computer Science and Engineering (2024–2028) · **CGPA: 8.52/10**
 **Backend and Data**<br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,redis,prisma" alt="Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis, Prisma"/>
 
+**Machine Learning and Data**<br/>
+<sub>From my Stock Intelligence API</sub>
+
+`Market data → Feature engineering → Stacked ensemble → API and charts`
+
+| Layer | Stack |
+|---|---|
+| 🤖 Models | Stacking: Ridge, Random Forest, Gradient Boosting |
+| 🧪 Features and validation | RSI, volatility, moving averages, TimeSeriesSplit |
+| ⚡ Serving | FastAPI, Uvicorn, Redis cache |
+| 🐳 Deployment setup | Docker, Docker Compose |
+
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/yfinance-5F01D1?style=for-the-badge&logo=yahoo&logoColor=white" alt="yfinance"/>
+
 **Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux" alt="Git, GitHub, Linux"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker" alt="Git, GitHub, Linux, Docker"/>
 
 </div>
 
